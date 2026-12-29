@@ -1,0 +1,13 @@
+shift 1 pulses 2 quarter turns 2
+shift 2 pulses 3 quarter turns 2
+shift 3 pulses 6 quarter turns 4
+shift 4 pulses 5 quarter turns 4
+shift 5 pulses 8 quarter turns 6
+shift 8 pulses 11 quarter turns 8
+shift 13 pulses 18 quarter turns 14
+shift 16 pulses 21 quarter turns 16
+Eight direct ring evolutions and final cut ranks checked
+Five samples identify opposite shifts -2 and 3, ten give distance two
+180 random complex hopping matrices checked against cut speed
+258 checks of nonconstant dispersions with constant combined phases
+Rejected 46 altered inputs
